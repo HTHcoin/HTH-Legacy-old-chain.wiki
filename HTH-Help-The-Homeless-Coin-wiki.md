@@ -1,6 +1,4 @@
-HTH Help The Homeless Coin wiki
-HTH logo
-
+![HTH Coin](https://hthcoin.world/images/logo.png)
 HTHCoin is an open source project built on a fork of bitcoin.
 
 It was launched on the 1st of July 2018. It's a truly open source project, no pre-mine, no ICO, focused on building a useful technology that will Help The Homeless worldwide, with a strong and growing community.
