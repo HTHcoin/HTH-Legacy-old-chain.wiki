@@ -1,7 +1,7 @@
 ![HTH Coin](https://hthcoin.world/images/logo.png)
-HTHCoin is an open source project built on a fork of bitcoin.
 
-It was launched on the 1st of July 2018. It's a truly open source project, no pre-mine, no ICO, focused on building a useful technology that will Help The Homeless worldwide, with a strong and growing community.
+HTHCoin is an open source project built on a fork of bitcoin, launched on the 1st of July 2018. 
+It's a truly open source project, no pre-mine, no ICO, focused on building a useful technology that will Help The Homeless worldwide, with a strong and growing community.
 
 
 August 20, 2018 Help The Homeless Worldwide A NJ Nonprofit Corporation got its approval for 501(c)(3) Federal Tax Exemption.
