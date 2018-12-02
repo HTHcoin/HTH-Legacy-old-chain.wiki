@@ -44,7 +44,8 @@ Script Link: https://github.com/HTHcoin/Masternodescripts
 * https://bsod.pw/		 discord: https://discord.gg/zwYddjX
 * http://swampthing.net/	         discord: https://discord.gg/PxwMzE2
 * https://minerscore.com/	         discord: https://discord.gg/ek5ZqDh
-**Disclaimer HTH Coin does not run these third-party services and can take no responsibility**
+
+Disclaimer HTH Coin does not run these third-party services and can take no responsibility**
 
 **Charity Fund**
 
