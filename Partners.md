@@ -1,14 +1,14 @@
-* Land for the Homeless
+Land for the Homeless
 
-HTH Donation Address: 
+* HTH Donation Address: 
 HFWpQU9VbEFMvEnNgdXjH6xC5zdUvKEadr
-* Grassroots Crisis Intervention
+Grassroots Crisis Intervention
 
-HTH Donation Address: 
+* HTH Donation Address: 
 HUrsYtBYQqCPCqezHN5k51vKWXpFiNpwrz
-* The Salvation Army
 
-HTH Donation Address: 
+The Salvation Army
+* HTH Donation Address: 
 HQvnLwk1wvzY8jPjVtDdx8JVBnD3i6G5zk
 
 * My Crypto Stats
