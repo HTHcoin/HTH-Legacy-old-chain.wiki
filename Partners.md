@@ -9,12 +9,15 @@ Grassroots Crisis Intervention
 HUrsYtBYQqCPCqezHN5k51vKWXpFiNpwrz
 
 The Salvation Army
+
 * HTH Donation Address: 
 HQvnLwk1wvzY8jPjVtDdx8JVBnD3i6G5zk
 
-* My Crypto Stats
-* Smartrade
-* MN World
+My Crypto Stats
+
+Smartrade
+
+MN World
 
 All partners are listed on our site!
 
