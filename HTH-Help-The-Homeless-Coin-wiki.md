@@ -50,7 +50,8 @@ https://minerscore.com/	         discord: https://discord.gg/ek5ZqDh
 
 The charity fund is the heart of Help the Homeless coin.
 Total Charity Amount Raised to date 12/01/2018: Over 74 Million
-For a live update on the amount raised to date click here
+
+* For a live update on the amount raised to date: https://hthcoin.world/charity.php
 
 **BTC & HTH Donation Address**
 
@@ -79,17 +80,16 @@ https://hthcoin.world/partners.php
 
 **Official Links:**
 
-Website: https://hthcoin.world/
+Website: https://hthcoin.world/`
 
-Charity: https://hthcoin.world/charity.php
+Charity: https://hthcoin.world/charity.php`
 
-Explorer: http://explorer.hthcoin.world/
+Explorer: http://explorer.hthcoin.world/`
 
-Github: https://github.com/HTHcoin/HTH/releases
+Github: https://github.com/HTHcoin/HTH/releases`
 
-Ann: https://bitcointalk.org/index.php?topic=4578705
+Ann: https://bitcointalk.org/index.php?topic=4578705`
 
-Twitter: https://twitter.com/hthcoin
+Twitter: https://twitter.com/hthcoin`
 
-Discord: https://discord.gg/eUKyUbB
-
+Discord: https://discord.gg/eUKyUbB`
