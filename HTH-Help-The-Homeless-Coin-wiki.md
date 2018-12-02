@@ -63,9 +63,41 @@ BTC Address: 3Kmqb2d9fBTq7kr66Hp5N47661QzS9dKoQ
 https://github.com/HTHcoin/HTH/raw/master/Light_Paper.pdf
 
 **HTH-Coin Partners**
-https://hthcoin.world/partners.php
 
-**Achievements to Date:**
+**Land for the Homeless**
+
+* HTH Donation Address: 
+HFWpQU9VbEFMvEnNgdXjH6xC5zdUvKEadr
+* https://www.landforthehomeless.org/
+
+**Grassroots Crisis Intervention**
+
+* HTH Donation Address: 
+HUrsYtBYQqCPCqezHN5k51vKWXpFiNpwrz
+* https://www.landforthehomeless.org/
+
+**The Salvation Army**
+
+* HTH Donation Address: 
+HQvnLwk1wvzY8jPjVtDdx8JVBnD3i6G5zk
+* https://www.salvationarmy.gr/
+
+**My Crypto Stats**
+
+* https://mycryptostats.com/
+
+**Smartrade**
+
+* https://smartrade.com/
+
+**MN World**
+
+* https://masternode-world.com/
+
+
+All partners are listed on our site!
+
+https://hthcoin.world/partners.php**Achievements to Date:**
 
 * Help The Homeless Coin blockchain launch day was July 1, 2018 to over 2,000 people with zero issues.
 * Help The Homeless Coin paid for Crypto-Bridge cryptocurrency exchange out of pocket & were listed July 7, 2018. HTH Coin paid ,900 for listing & was listed by Crypto-Bridge early instead of the 14 day waiting period for all coins.
