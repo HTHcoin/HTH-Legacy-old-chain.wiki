@@ -21,3 +21,5 @@ git clone https://github.com/twystidceed/HTH-MN-setup.git && cd HTH-MN-setup && 
 
 Consider becoming a HTH referral at Digital Ocean https://m.do.co/c/83c93c25a339
 Pay $25, you get $100 to spend the first two months, and HTH get $25 in referral earnings.
+
+For manual setup of masternodes, check the doc: https://github.com/HTHcoin/HTH/blob/master/doc/masternode_conf.md
