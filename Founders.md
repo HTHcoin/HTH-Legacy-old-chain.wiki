@@ -24,7 +24,7 @@ Cryptocurrency enthusiast who sees it all in New York City, USA
 
 Cecil D
 
-Cryptocurrency enthusiast from the United Kingdom
+Crypto enthusiast and solutionist from  the United Kingdom
 
 CircuitBreaker
 
