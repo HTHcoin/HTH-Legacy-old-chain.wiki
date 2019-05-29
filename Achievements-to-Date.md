@@ -1,5 +1,6 @@
 **Achievements to Date:**
 
+* Help The Homeless Coin was a NON ICO project that was self-funded by the founders.
 * Help The Homeless Coin blockchain launch day was July 1, 2018 to over 2,000 people with zero issues.
 * Help The Homeless Coin paid for Crypto-Bridge cryptocurrency exchange out of pocket & were listed July 7, 2018. HTH Coin paid ,900 for listing & was listed by Crypto-Bridge early instead of the 14 day waiting period for all coins.
 * Help The Homeless Coin has completed it's first round of care packages to Destiny's Bridge in Howell, NJ July 14 & was paid for by the team without using any donations.
